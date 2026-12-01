@@ -1,0 +1,3 @@
+Exception in thread "main" java.lang.NullPointerException: Cannot invoke "java.lang.Integer.intValue()" because the return value of "com.kiroween.demo.InventoryChecker.getStock(String)" is null
+	at com.kiroween.demo.OrderService.placeOrder(OrderService.java:12)
+	at com.kiroween.demo.Main.main(Main.java:8)
