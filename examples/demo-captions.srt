@@ -1,54 +1,54 @@
 1
-00:00:00,000 --> 00:00:08,000
+00:00:00,000 --> 00:00:05,243
 StackWhisperer: locate a Java bug straight from its stack trace.
 
 2
-00:00:08,000 --> 00:00:16,000
+00:00:05,243 --> 00:00:10,486
 Demo project with one intentional bug: ordering an item that doesn't exist.
 
 3
-00:00:16,000 --> 00:00:24,000
+00:00:10,486 --> 00:00:15,729
 Running it crashes with a NullPointerException.
 
 4
-00:00:24,000 --> 00:00:34,000
+00:00:15,729 --> 00:00:22,282
 The trace is real, but which line actually caused it?
 
 5
-00:00:34,000 --> 00:00:46,000
+00:00:22,282 --> 00:00:30,147
 Running parse_stacktrace.py against the repo...
 
 6
-00:00:46,000 --> 00:01:00,000
+00:00:30,147 --> 00:00:39,322
 It resolves every frame to real source, keeps only project code, and attaches source context.
 
 7
-00:01:00,000 --> 00:01:14,000
+00:00:39,322 --> 00:00:48,497
 Frame 1 resolves to OrderService.java line 12 - the real bug, with source context attached.
 
 8
-00:01:14,000 --> 00:01:30,000
+00:00:48,497 --> 00:00:58,983
 This JSON is exactly what the Kiro skill, Stack Whisperer, hands to the agent.
 
 9
-00:01:30,000 --> 00:01:50,000
+00:00:58,983 --> 00:01:12,090
 Kiro reads the snippet and explains the root cause: getStock() returns null for
 unknown items, and auto-unboxing that null throws the NullPointerException.
 
 10
-00:01:50,000 --> 00:02:10,000
+00:01:12,090 --> 00:01:25,198
 Proposed fix: check for null explicitly and raise a clear "unknown item" error
 instead of crashing.
 
 11
-00:02:10,000 --> 00:02:35,000
+00:01:25,198 --> 00:01:41,582
 One script, one Kiro skill, one targeted fix. No guessed file paths, no invented
 line numbers.
 
 12
-00:02:35,000 --> 00:02:47,000
+00:01:41,582 --> 00:01:49,446
 Built for Kiroween 2026.
 
 13
-00:02:47,000 --> 00:02:57,000
+00:01:49,446 --> 00:01:56,000
 Code: github.com/1579353895/stack-whisperer
