@@ -20,7 +20,7 @@ Running parse_stacktrace.py against the repo...
 
 6
 00:00:46,000 --> 00:01:00,000
-It resolves every frame to real source, filters out JDK noise, keeps only project code.
+It resolves every frame to real source, keeps only project code, and attaches source context.
 
 7
 00:01:00,000 --> 00:01:14,000
@@ -46,9 +46,9 @@ One script, one Kiro skill, one targeted fix. No guessed file paths, no invented
 line numbers.
 
 12
-00:02:35,000 --> 00:02:50,000
+00:02:35,000 --> 00:02:47,000
 Built for Kiroween 2026.
 
 13
-00:02:50,000 --> 00:03:00,000
+00:02:47,000 --> 00:02:57,000
 Code: github.com/1579353895/stack-whisperer
